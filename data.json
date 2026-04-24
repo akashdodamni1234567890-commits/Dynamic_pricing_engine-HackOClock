@@ -1,0 +1,2484 @@
+{
+  "products": [
+    {
+      "id": "ca105e7e-4eb9-4032-bac0-62089f6a0f41",
+      "name": "Lizol Floor Cleaner Citrus 2L",
+      "category": "Household Essentials",
+      "brand": "Lizol",
+      "keyword": "Lizol floor cleaner citrus 2 litre",
+      "current_price": 399,
+      "cost_price": 310,
+      "min_price": 349,
+      "max_price": 450,
+      "stock": 15,
+      "units_sold": 85,
+      "image_url": "/products/lizol.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "0b8a0071-16cb-4cf3-bbde-40ee7800f214",
+      "name": "Surf Excel Matic Liquid 2L",
+      "category": "Household Essentials",
+      "brand": "Surf Excel",
+      "keyword": "Surf Excel matic front load liquid detergent 2 litre",
+      "current_price": 549,
+      "cost_price": 420,
+      "min_price": 499,
+      "max_price": 649,
+      "stock": 12,
+      "units_sold": 62,
+      "image_url": "/products/surf_excel.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "b347df46-31e2-4d73-9453-a88a980c4b1e",
+      "name": "Milton Aqua SS Water Bottle 1L",
+      "category": "Household Essentials",
+      "brand": "Milton",
+      "keyword": "Milton aqua stainless steel water bottle 1 litre",
+      "current_price": 599,
+      "cost_price": 380,
+      "min_price": 499,
+      "max_price": 799,
+      "stock": 8,
+      "units_sold": 34,
+      "image_url": "/products/milton.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "cdf4d4b6-80e2-4bc4-b106-06306572cd43",
+      "name": "Scotch-Brite Scrub Pad Pack of 6",
+      "category": "Household Essentials",
+      "brand": "Scotch-Brite",
+      "keyword": "Scotch Brite scrub pad pack of 6",
+      "current_price": 119,
+      "cost_price": 78,
+      "min_price": 99,
+      "max_price": 149,
+      "stock": 25,
+      "units_sold": 120,
+      "image_url": "/products/scotch_brite.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "327e8059-968b-48ab-acd3-4efeb2086ae1",
+      "name": "Dove Cream Beauty Bar 125g x 4",
+      "category": "Personal Care",
+      "brand": "Dove",
+      "keyword": "Dove cream beauty bathing bar 125g pack of 4",
+      "current_price": 296,
+      "cost_price": 220,
+      "min_price": 260,
+      "max_price": 340,
+      "stock": 18,
+      "units_sold": 95,
+      "image_url": "/products/dove.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "e99b607b-49fc-4160-9325-d4ff40fd3745",
+      "name": "Colgate MaxFresh Toothpaste 300g",
+      "category": "Personal Care",
+      "brand": "Colgate",
+      "keyword": "Colgate maxfresh cooling crystals toothpaste 300g",
+      "current_price": 199,
+      "cost_price": 145,
+      "min_price": 169,
+      "max_price": 230,
+      "stock": 20,
+      "units_sold": 110,
+      "image_url": "/products/colgate.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "99e28d50-619d-441d-8930-7fccba0050c4",
+      "name": "Nivea Body Lotion Cocoa Nourish 400ml",
+      "category": "Personal Care",
+      "brand": "Nivea",
+      "keyword": "Nivea cocoa nourish body lotion 400ml",
+      "current_price": 449,
+      "cost_price": 320,
+      "min_price": 389,
+      "max_price": 520,
+      "stock": 10,
+      "units_sold": 42,
+      "image_url": "/products/nivea.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "a17cc788-79b6-47cd-b991-45bbc6f5bb02",
+      "name": "Tata Sampann Toor Dal 1kg",
+      "category": "Groceries",
+      "brand": "Tata Sampann",
+      "keyword": "Tata Sampann unpolished toor dal 1 kg",
+      "current_price": 179,
+      "cost_price": 140,
+      "min_price": 155,
+      "max_price": 210,
+      "stock": 22,
+      "units_sold": 130,
+      "image_url": "/products/tata_dal.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "d312d89e-2f23-4c2e-bfaf-8cc16ef786a7",
+      "name": "Tata Tea Gold 1kg",
+      "category": "Groceries",
+      "brand": "Tata Tea",
+      "keyword": "Tata Tea Gold 1kg loose leaf tea",
+      "current_price": 540,
+      "cost_price": 430,
+      "min_price": 489,
+      "max_price": 599,
+      "stock": 14,
+      "units_sold": 78,
+      "image_url": "/products/tata_tea.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "98f8a2fa-e4cf-47f9-ad3a-6ea30944a497",
+      "name": "Fortune Sunlite Refined Oil 5L",
+      "category": "Groceries",
+      "brand": "Fortune",
+      "keyword": "Fortune sunlite refined sunflower oil 5 litre",
+      "current_price": 699,
+      "cost_price": 580,
+      "min_price": 629,
+      "max_price": 799,
+      "stock": 6,
+      "units_sold": 55,
+      "image_url": "/products/fortune_oil.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "b9499eca-d30e-4672-bd87-3cb70a50debd",
+      "name": "Maggi 2-Min Masala Noodles 12 Pack",
+      "category": "Groceries",
+      "brand": "Maggi",
+      "keyword": "Maggi 2 minute masala instant noodles 12 pack",
+      "current_price": 168,
+      "cost_price": 130,
+      "min_price": 144,
+      "max_price": 190,
+      "stock": 30,
+      "units_sold": 160,
+      "image_url": "/products/maggi.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "4d3e7a84-8201-4eef-ab22-e6ac1ff9bd58",
+      "name": "Jockey Men Cotton T-Shirt",
+      "category": "Clothing",
+      "brand": "Jockey",
+      "keyword": "Jockey men round neck cotton t-shirt",
+      "current_price": 499,
+      "cost_price": 300,
+      "min_price": 399,
+      "max_price": 599,
+      "stock": 10,
+      "units_sold": 25,
+      "image_url": "/products/jockey.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "bf6b54ac-eae3-4605-987a-0f9a2d429ce4",
+      "name": "Bata Men Slippers",
+      "category": "Clothing",
+      "brand": "Bata",
+      "keyword": "Bata men hawaii flip flop slippers",
+      "current_price": 299,
+      "cost_price": 180,
+      "min_price": 249,
+      "max_price": 399,
+      "stock": 14,
+      "units_sold": 38,
+      "image_url": "/products/bata.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "abfeb69f-1e6a-4208-b5b1-94ff36fe51a1",
+      "name": "boAt BassHeads 100 Earphones",
+      "category": "Electronics",
+      "brand": "boAt",
+      "keyword": "boAt BassHeads 100 wired earphones with mic",
+      "current_price": 449,
+      "cost_price": 280,
+      "min_price": 349,
+      "max_price": 599,
+      "stock": 20,
+      "units_sold": 72,
+      "image_url": "/products/boat.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "15d1f547-f3dd-4770-a352-353fe82a9c69",
+      "name": "Ambrane 10000mAh Power Bank",
+      "category": "Electronics",
+      "brand": "Ambrane",
+      "keyword": "Ambrane 10000 mAh power bank fast charging",
+      "current_price": 799,
+      "cost_price": 520,
+      "min_price": 649,
+      "max_price": 999,
+      "stock": 7,
+      "units_sold": 30,
+      "image_url": "/products/ambrane.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "fa95eece-7b2b-4975-86d9-3ffc461cd6a2",
+      "name": "Wipro 9W LED Bulb Pack of 4",
+      "category": "Electronics",
+      "brand": "Wipro",
+      "keyword": "Wipro 9 watt LED bulb cool day light pack of 4",
+      "current_price": 299,
+      "cost_price": 190,
+      "min_price": 249,
+      "max_price": 399,
+      "stock": 18,
+      "units_sold": 88,
+      "image_url": "/products/wipro_bulb.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "8c216984-9990-40da-bf14-722810847596",
+      "name": "Classmate Long Notebook Pack of 6",
+      "category": "Stationery",
+      "brand": "Classmate",
+      "keyword": "Classmate long notebook 180 pages pack of 6",
+      "current_price": 270,
+      "cost_price": 180,
+      "min_price": 230,
+      "max_price": 330,
+      "stock": 25,
+      "units_sold": 65,
+      "image_url": "/products/classmate.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "73e60b1a-9f11-45ce-a9b9-b5cc22843892",
+      "name": "Amazon Basics Cotton Bedsheet King",
+      "category": "Home Comfort",
+      "brand": "Amazon Basics",
+      "keyword": "Amazon Basics cotton bedsheet king size 144 TC",
+      "current_price": 699,
+      "cost_price": 450,
+      "min_price": 549,
+      "max_price": 899,
+      "stock": 5,
+      "units_sold": 18,
+      "image_url": "/products/bedsheet.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "1255d8f4-730d-448a-8e52-1d7c6e51852b",
+      "name": "Trident Cotton Bath Towel Set of 2",
+      "category": "Home Comfort",
+      "brand": "Trident",
+      "keyword": "Trident cotton bath towel set of 2",
+      "current_price": 599,
+      "cost_price": 380,
+      "min_price": 499,
+      "max_price": 799,
+      "stock": 8,
+      "units_sold": 22,
+      "image_url": "/products/trident_towel.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    },
+    {
+      "id": "432e57a0-72c6-47b1-9cbf-8fe724bdaec5",
+      "name": "Portronics USB Extension Board 4 Socket",
+      "category": "Electronics",
+      "brand": "Portronics",
+      "keyword": "Portronics power plate USB extension board 4 socket",
+      "current_price": 599,
+      "cost_price": 380,
+      "min_price": 499,
+      "max_price": 749,
+      "stock": 9,
+      "units_sold": 40,
+      "image_url": "/products/portronics.png",
+      "created_at": "2026-04-23T23:22:42.705Z",
+      "updated_at": "2026-04-23T23:22:42.705Z"
+    }
+  ],
+  "snapshots": [
+    {
+      "id": "21998b6e-7739-4a3d-b6d8-112ed610e1bd",
+      "product_id": "ca105e7e-4eb9-4032-bac0-62089f6a0f41",
+      "comp_min": 378,
+      "comp_avg": 401,
+      "comp_max": 408,
+      "sellers": [
+        {
+          "name": "Amazon India",
+          "price": 378
+        },
+        {
+          "name": "Flipkart",
+          "price": 380
+        },
+        {
+          "name": "Meesho",
+          "price": 407
+        },
+        {
+          "name": "JioMart",
+          "price": 408
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.734Z"
+    },
+    {
+      "id": "7e69b056-bfef-42d8-a4b6-e71261c4b793",
+      "product_id": "0b8a0071-16cb-4cf3-bbde-40ee7800f214",
+      "comp_min": 472,
+      "comp_avg": 541,
+      "comp_max": 569,
+      "sellers": [
+        {
+          "name": "Meesho",
+          "price": 472
+        },
+        {
+          "name": "Amazon India",
+          "price": 516
+        },
+        {
+          "name": "JioMart",
+          "price": 516
+        },
+        {
+          "name": "Flipkart",
+          "price": 569
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.734Z"
+    },
+    {
+      "id": "6cf96e27-4b6d-48e3-b795-578838ee2ae2",
+      "product_id": "b347df46-31e2-4d73-9453-a88a980c4b1e",
+      "comp_min": 563,
+      "comp_avg": 603,
+      "comp_max": 619,
+      "sellers": [
+        {
+          "name": "Meesho",
+          "price": 563
+        },
+        {
+          "name": "JioMart",
+          "price": 579
+        },
+        {
+          "name": "Flipkart",
+          "price": 581
+        },
+        {
+          "name": "Amazon India",
+          "price": 619
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.734Z"
+    },
+    {
+      "id": "e31adbd6-d2b2-4264-af6a-80b8949106b9",
+      "product_id": "cdf4d4b6-80e2-4bc4-b106-06306572cd43",
+      "comp_min": 104,
+      "comp_avg": 118,
+      "comp_max": 119,
+      "sellers": [
+        {
+          "name": "Meesho",
+          "price": 104
+        },
+        {
+          "name": "Flipkart",
+          "price": 112
+        },
+        {
+          "name": "Amazon India",
+          "price": 118
+        },
+        {
+          "name": "JioMart",
+          "price": 119
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.734Z"
+    },
+    {
+      "id": "6dde52f3-0074-4e26-b3e5-936e90122922",
+      "product_id": "327e8059-968b-48ab-acd3-4efeb2086ae1",
+      "comp_min": 269,
+      "comp_avg": 292,
+      "comp_max": 301,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 269
+        },
+        {
+          "name": "JioMart",
+          "price": 288
+        },
+        {
+          "name": "Amazon India",
+          "price": 294
+        },
+        {
+          "name": "Meesho",
+          "price": 301
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.734Z"
+    },
+    {
+      "id": "c18f216f-19c9-4ad8-94ea-50c653ab25bc",
+      "product_id": "e99b607b-49fc-4160-9325-d4ff40fd3745",
+      "comp_min": 181,
+      "comp_avg": 194,
+      "comp_max": 196,
+      "sellers": [
+        {
+          "name": "Meesho",
+          "price": 181
+        },
+        {
+          "name": "JioMart",
+          "price": 186
+        },
+        {
+          "name": "Flipkart",
+          "price": 194
+        },
+        {
+          "name": "Amazon India",
+          "price": 196
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.734Z"
+    },
+    {
+      "id": "47da7e0d-7360-4a38-9c13-e13c64ae23bb",
+      "product_id": "99e28d50-619d-441d-8930-7fccba0050c4",
+      "comp_min": 418,
+      "comp_avg": 448,
+      "comp_max": 447,
+      "sellers": [
+        {
+          "name": "Meesho",
+          "price": 418
+        },
+        {
+          "name": "Amazon India",
+          "price": 437
+        },
+        {
+          "name": "Flipkart",
+          "price": 440
+        },
+        {
+          "name": "JioMart",
+          "price": 447
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.734Z"
+    },
+    {
+      "id": "2e35d86b-b0de-47a9-8952-d1faa2c23396",
+      "product_id": "a17cc788-79b6-47cd-b991-45bbc6f5bb02",
+      "comp_min": 162,
+      "comp_avg": 178,
+      "comp_max": 178,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 162
+        },
+        {
+          "name": "Meesho",
+          "price": 167
+        },
+        {
+          "name": "JioMart",
+          "price": 170
+        },
+        {
+          "name": "Amazon India",
+          "price": 178
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.734Z"
+    },
+    {
+      "id": "f285efcd-4012-4651-b4cd-2038079acb42",
+      "product_id": "d312d89e-2f23-4c2e-bfaf-8cc16ef786a7",
+      "comp_min": 518,
+      "comp_avg": 535,
+      "comp_max": 553,
+      "sellers": [
+        {
+          "name": "Amazon India",
+          "price": 518
+        },
+        {
+          "name": "JioMart",
+          "price": 518
+        },
+        {
+          "name": "Flipkart",
+          "price": 537
+        },
+        {
+          "name": "Meesho",
+          "price": 553
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.734Z"
+    },
+    {
+      "id": "960896be-4601-4799-a559-06923b7b73a4",
+      "product_id": "98f8a2fa-e4cf-47f9-ad3a-6ea30944a497",
+      "comp_min": 649,
+      "comp_avg": 674,
+      "comp_max": 708,
+      "sellers": [
+        {
+          "name": "Meesho",
+          "price": 649
+        },
+        {
+          "name": "JioMart",
+          "price": 676
+        },
+        {
+          "name": "Amazon India",
+          "price": 680
+        },
+        {
+          "name": "Flipkart",
+          "price": 708
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.734Z"
+    },
+    {
+      "id": "7df84ac6-195c-46bb-b9fb-726f89f861b6",
+      "product_id": "b9499eca-d30e-4672-bd87-3cb70a50debd",
+      "comp_min": 149,
+      "comp_avg": 168,
+      "comp_max": 170,
+      "sellers": [
+        {
+          "name": "Meesho",
+          "price": 149
+        },
+        {
+          "name": "Flipkart",
+          "price": 156
+        },
+        {
+          "name": "JioMart",
+          "price": 160
+        },
+        {
+          "name": "Amazon India",
+          "price": 170
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.734Z"
+    },
+    {
+      "id": "f0828d1b-3f02-49b9-a41c-7aeb7cd95953",
+      "product_id": "4d3e7a84-8201-4eef-ab22-e6ac1ff9bd58",
+      "comp_min": 462,
+      "comp_avg": 502,
+      "comp_max": 501,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 462
+        },
+        {
+          "name": "Meesho",
+          "price": 484
+        },
+        {
+          "name": "JioMart",
+          "price": 496
+        },
+        {
+          "name": "Amazon India",
+          "price": 501
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.734Z"
+    },
+    {
+      "id": "743f9c5a-ba08-47de-94cd-24a3e780ce5b",
+      "product_id": "bf6b54ac-eae3-4605-987a-0f9a2d429ce4",
+      "comp_min": 275,
+      "comp_avg": 302,
+      "comp_max": 311,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 275
+        },
+        {
+          "name": "Meesho",
+          "price": 278
+        },
+        {
+          "name": "JioMart",
+          "price": 298
+        },
+        {
+          "name": "Amazon India",
+          "price": 311
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.734Z"
+    },
+    {
+      "id": "28909312-48aa-4d6b-895e-4588b78722fd",
+      "product_id": "abfeb69f-1e6a-4208-b5b1-94ff36fe51a1",
+      "comp_min": 420,
+      "comp_avg": 437,
+      "comp_max": 444,
+      "sellers": [
+        {
+          "name": "Meesho",
+          "price": 420
+        },
+        {
+          "name": "Flipkart",
+          "price": 429
+        },
+        {
+          "name": "JioMart",
+          "price": 436
+        },
+        {
+          "name": "Amazon India",
+          "price": 444
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.734Z"
+    },
+    {
+      "id": "a4ff66fc-1c57-4463-9a91-c870c0479ef3",
+      "product_id": "15d1f547-f3dd-4770-a352-353fe82a9c69",
+      "comp_min": 703,
+      "comp_avg": 789,
+      "comp_max": 810,
+      "sellers": [
+        {
+          "name": "Meesho",
+          "price": 703
+        },
+        {
+          "name": "Amazon India",
+          "price": 767
+        },
+        {
+          "name": "JioMart",
+          "price": 783
+        },
+        {
+          "name": "Flipkart",
+          "price": 810
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.734Z"
+    },
+    {
+      "id": "81550010-0898-4ab7-91a5-b97916570181",
+      "product_id": "fa95eece-7b2b-4975-86d9-3ffc461cd6a2",
+      "comp_min": 262,
+      "comp_avg": 298,
+      "comp_max": 308,
+      "sellers": [
+        {
+          "name": "Meesho",
+          "price": 262
+        },
+        {
+          "name": "Amazon India",
+          "price": 281
+        },
+        {
+          "name": "JioMart",
+          "price": 287
+        },
+        {
+          "name": "Flipkart",
+          "price": 308
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.734Z"
+    },
+    {
+      "id": "b80f9895-a191-46bf-ad6d-f599e025a5d2",
+      "product_id": "8c216984-9990-40da-bf14-722810847596",
+      "comp_min": 256,
+      "comp_avg": 266,
+      "comp_max": 276,
+      "sellers": [
+        {
+          "name": "Meesho",
+          "price": 256
+        },
+        {
+          "name": "Amazon India",
+          "price": 261
+        },
+        {
+          "name": "Flipkart",
+          "price": 264
+        },
+        {
+          "name": "JioMart",
+          "price": 276
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.734Z"
+    },
+    {
+      "id": "0371bc7b-d38d-4d37-88f1-b614ec67fded",
+      "product_id": "73e60b1a-9f11-45ce-a9b9-b5cc22843892",
+      "comp_min": 620,
+      "comp_avg": 695,
+      "comp_max": 725,
+      "sellers": [
+        {
+          "name": "Meesho",
+          "price": 620
+        },
+        {
+          "name": "Amazon India",
+          "price": 672
+        },
+        {
+          "name": "JioMart",
+          "price": 683
+        },
+        {
+          "name": "Flipkart",
+          "price": 725
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.734Z"
+    },
+    {
+      "id": "654d5360-941d-40dc-abe1-1aa8e41b0eeb",
+      "product_id": "1255d8f4-730d-448a-8e52-1d7c6e51852b",
+      "comp_min": 529,
+      "comp_avg": 606,
+      "comp_max": 615,
+      "sellers": [
+        {
+          "name": "Meesho",
+          "price": 529
+        },
+        {
+          "name": "Amazon India",
+          "price": 577
+        },
+        {
+          "name": "JioMart",
+          "price": 584
+        },
+        {
+          "name": "Flipkart",
+          "price": 615
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.735Z"
+    },
+    {
+      "id": "80eacf52-4da0-4e2e-8647-856ed85247a9",
+      "product_id": "432e57a0-72c6-47b1-9cbf-8fe724bdaec5",
+      "comp_min": 541,
+      "comp_avg": 595,
+      "comp_max": 616,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 541
+        },
+        {
+          "name": "Meesho",
+          "price": 552
+        },
+        {
+          "name": "Amazon India",
+          "price": 612
+        },
+        {
+          "name": "JioMart",
+          "price": 616
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:07:42.735Z"
+    },
+    {
+      "id": "f5c21b69-feca-4b6b-aabe-ae9851445403",
+      "product_id": "ca105e7e-4eb9-4032-bac0-62089f6a0f41",
+      "comp_min": 389,
+      "comp_avg": 409,
+      "comp_max": 429,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 399
+        },
+        {
+          "name": "Amazon India",
+          "price": 389
+        },
+        {
+          "name": "Croma",
+          "price": 419
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 409
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 429
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:37.885Z"
+    },
+    {
+      "id": "608aa5ff-13ac-42c9-9266-f984ee5eb1c5",
+      "product_id": "0b8a0071-16cb-4cf3-bbde-40ee7800f214",
+      "comp_min": 529,
+      "comp_avg": 579,
+      "comp_max": 619,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 549
+        },
+        {
+          "name": "Amazon India",
+          "price": 529
+        },
+        {
+          "name": "Croma",
+          "price": 599
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 569
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 619
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:37.885Z"
+    },
+    {
+      "id": "3996a04a-bc21-4e23-901f-238f48289408",
+      "product_id": "b347df46-31e2-4d73-9453-a88a980c4b1e",
+      "comp_min": 549,
+      "comp_avg": 629,
+      "comp_max": 749,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 599
+        },
+        {
+          "name": "Amazon India",
+          "price": 649
+        },
+        {
+          "name": "Croma",
+          "price": 699
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 549
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 749
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:37.885Z"
+    },
+    {
+      "id": "c0d0f511-1085-4a94-a5ba-be7a444eeed8",
+      "product_id": "cdf4d4b6-80e2-4bc4-b106-06306572cd43",
+      "comp_min": 109,
+      "comp_avg": 127.2,
+      "comp_max": 149,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 119
+        },
+        {
+          "name": "Amazon India",
+          "price": 129
+        },
+        {
+          "name": "Croma",
+          "price": 139
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 109
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 149
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:37.889Z"
+    },
+    {
+      "id": "f00f3f1f-7bdd-4815-81db-1e74ce03f534",
+      "product_id": "327e8059-968b-48ab-acd3-4efeb2086ae1",
+      "comp_min": 289,
+      "comp_avg": 299,
+      "comp_max": 309,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 299
+        },
+        {
+          "name": "Amazon India",
+          "price": 289
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 309
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:37.889Z"
+    },
+    {
+      "id": "126e0aa8-75cb-4258-858a-599cd849f959",
+      "product_id": "e99b607b-49fc-4160-9325-d4ff40fd3745",
+      "comp_min": 179,
+      "comp_avg": 199,
+      "comp_max": 219,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 199
+        },
+        {
+          "name": "Amazon India",
+          "price": 209
+        },
+        {
+          "name": "Croma",
+          "price": 189
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 219
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 179
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:38.553Z"
+    },
+    {
+      "id": "36f0b6b6-965a-4d4d-a376-9293c761104a",
+      "product_id": "99e28d50-619d-441d-8930-7fccba0050c4",
+      "comp_min": 399,
+      "comp_avg": 447,
+      "comp_max": 489,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 419
+        },
+        {
+          "name": "Amazon India",
+          "price": 449
+        },
+        {
+          "name": "Croma",
+          "price": 399
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 479
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 489
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:38.553Z"
+    },
+    {
+      "id": "8329f331-4ed7-4800-8fdb-958c26162f13",
+      "product_id": "a17cc788-79b6-47cd-b991-45bbc6f5bb02",
+      "comp_min": 165,
+      "comp_avg": 181,
+      "comp_max": 199,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 179
+        },
+        {
+          "name": "Amazon India",
+          "price": 165
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 199
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:38.553Z"
+    },
+    {
+      "id": "50769aa2-91ce-4765-ac3d-eabcdcea6680",
+      "product_id": "d312d89e-2f23-4c2e-bfaf-8cc16ef786a7",
+      "comp_min": 519,
+      "comp_avg": 532.33,
+      "comp_max": 549,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 529
+        },
+        {
+          "name": "Amazon India",
+          "price": 549
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 519
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:38.553Z"
+    },
+    {
+      "id": "4de4deb0-b3d3-4254-8d99-9b062742431b",
+      "product_id": "98f8a2fa-e4cf-47f9-ad3a-6ea30944a497",
+      "comp_min": 679,
+      "comp_avg": 714,
+      "comp_max": 749,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 699
+        },
+        {
+          "name": "Amazon India",
+          "price": 729
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 679
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 749
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:38.553Z"
+    },
+    {
+      "id": "3b10e9b0-71b6-4060-86e7-8c7e04cc7ba9",
+      "product_id": "b9499eca-d30e-4672-bd87-3cb70a50debd",
+      "comp_min": 149,
+      "comp_avg": 157.33,
+      "comp_max": 164,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 159
+        },
+        {
+          "name": "Amazon India",
+          "price": 164
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 149
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:39.124Z"
+    },
+    {
+      "id": "83140818-d37a-436b-9f59-2a366de2e613",
+      "product_id": "4d3e7a84-8201-4eef-ab22-e6ac1ff9bd58",
+      "comp_min": 449,
+      "comp_avg": 485.67,
+      "comp_max": 529,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 449
+        },
+        {
+          "name": "Amazon India",
+          "price": 479
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 529
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:39.124Z"
+    },
+    {
+      "id": "5f67b706-dee1-47c7-97b5-5e05a869395c",
+      "product_id": "bf6b54ac-eae3-4605-987a-0f9a2d429ce4",
+      "comp_min": 299,
+      "comp_avg": 325.67,
+      "comp_max": 349,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 299
+        },
+        {
+          "name": "Amazon India",
+          "price": 329
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 349
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:39.124Z"
+    },
+    {
+      "id": "6907eb22-b9b7-492f-afe5-086bbd23c803",
+      "product_id": "abfeb69f-1e6a-4208-b5b1-94ff36fe51a1",
+      "comp_min": 399,
+      "comp_avg": 451,
+      "comp_max": 499,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 449
+        },
+        {
+          "name": "Amazon India",
+          "price": 399
+        },
+        {
+          "name": "Croma",
+          "price": 499
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 479
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 429
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:39.124Z"
+    },
+    {
+      "id": "bc05aa11-962a-4f7e-b437-9f57fedcbda0",
+      "product_id": "15d1f547-f3dd-4770-a352-353fe82a9c69",
+      "comp_min": 699,
+      "comp_avg": 799,
+      "comp_max": 899,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 749
+        },
+        {
+          "name": "Amazon India",
+          "price": 699
+        },
+        {
+          "name": "Croma",
+          "price": 899
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 799
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 849
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:39.124Z"
+    },
+    {
+      "id": "9ec8b3e9-dd7a-4860-a226-0e132482d110",
+      "product_id": "fa95eece-7b2b-4975-86d9-3ffc461cd6a2",
+      "comp_min": 279,
+      "comp_avg": 301,
+      "comp_max": 329,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 299
+        },
+        {
+          "name": "Amazon India",
+          "price": 289
+        },
+        {
+          "name": "Croma",
+          "price": 329
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 309
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 279
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:39.702Z"
+    },
+    {
+      "id": "4afb2c45-b6ce-45ea-8569-37b7c4806081",
+      "product_id": "8c216984-9990-40da-bf14-722810847596",
+      "comp_min": 249,
+      "comp_avg": 262.33,
+      "comp_max": 279,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 259
+        },
+        {
+          "name": "Amazon India",
+          "price": 249
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 279
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:39.702Z"
+    },
+    {
+      "id": "bb64aa0c-aa90-4901-9b4e-01918f36d31d",
+      "product_id": "73e60b1a-9f11-45ce-a9b9-b5cc22843892",
+      "comp_min": 649,
+      "comp_avg": 724,
+      "comp_max": 799,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 649
+        },
+        {
+          "name": "Amazon India",
+          "price": 699
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 749
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 799
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:39.702Z"
+    },
+    {
+      "id": "8c01a7af-6ffa-43e3-974d-e0a36002f688",
+      "product_id": "1255d8f4-730d-448a-8e52-1d7c6e51852b",
+      "comp_min": 549,
+      "comp_avg": 629,
+      "comp_max": 749,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 599
+        },
+        {
+          "name": "Amazon India",
+          "price": 649
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 549
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 699
+        },
+        {
+          "name": "Croma",
+          "price": 749
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:39.703Z"
+    },
+    {
+      "id": "7068e990-fc67-49a9-b55e-991fd8978bb8",
+      "product_id": "432e57a0-72c6-47b1-9cbf-8fe724bdaec5",
+      "comp_min": 599,
+      "comp_avg": 631.2,
+      "comp_max": 699,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 649
+        },
+        {
+          "name": "Amazon India",
+          "price": 599
+        },
+        {
+          "name": "Croma",
+          "price": 699
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 629
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 679
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:44:39.703Z"
+    },
+    {
+      "id": "0181ee21-9a75-47d0-a1a5-9aca3132b358",
+      "product_id": "ca105e7e-4eb9-4032-bac0-62089f6a0f41",
+      "comp_min": 350,
+      "comp_avg": 416,
+      "comp_max": 499,
+      "sellers": [
+        {
+          "name": "Amazon",
+          "price": 350
+        },
+        {
+          "name": "Flipkart",
+          "price": 400
+        },
+        {
+          "name": "BigBasket",
+          "price": 499
+        }
+      ],
+      "source": "firecrawl",
+      "scraped_at": "2026-04-23T23:54:02.883Z"
+    },
+    {
+      "id": "4b97e185-98db-47fb-98ad-4798a1032b2c",
+      "product_id": "0b8a0071-16cb-4cf3-bbde-40ee7800f214",
+      "comp_min": 529,
+      "comp_avg": 571,
+      "comp_max": 619,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 549
+        },
+        {
+          "name": "Amazon India",
+          "price": 529
+        },
+        {
+          "name": "Croma",
+          "price": 599
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 579
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 619
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:02.883Z"
+    },
+    {
+      "id": "40efc28e-a454-4476-b667-935be45fd440",
+      "product_id": "b347df46-31e2-4d73-9453-a88a980c4b1e",
+      "comp_min": 549,
+      "comp_avg": 629,
+      "comp_max": 749,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 599
+        },
+        {
+          "name": "Amazon India",
+          "price": 649
+        },
+        {
+          "name": "Croma",
+          "price": 699
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 549
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 749
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:02.883Z"
+    },
+    {
+      "id": "35435bf0-3749-422e-9cb5-7072b1abde59",
+      "product_id": "cdf4d4b6-80e2-4bc4-b106-06306572cd43",
+      "comp_min": 109,
+      "comp_avg": 123,
+      "comp_max": 139,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 119
+        },
+        {
+          "name": "Amazon India",
+          "price": 129
+        },
+        {
+          "name": "Croma",
+          "price": 139
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 109
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 129
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:02.883Z"
+    },
+    {
+      "id": "3b889303-d285-4201-b113-5ba15606da5a",
+      "product_id": "327e8059-968b-48ab-acd3-4efeb2086ae1",
+      "comp_min": 289,
+      "comp_avg": 299,
+      "comp_max": 309,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 299
+        },
+        {
+          "name": "Amazon India",
+          "price": 289
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 309
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:02.883Z"
+    },
+    {
+      "id": "98618bf4-a99b-472c-b4bb-bfbdd61b69ca",
+      "product_id": "e99b607b-49fc-4160-9325-d4ff40fd3745",
+      "comp_min": 179,
+      "comp_avg": 196,
+      "comp_max": 209,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 199
+        },
+        {
+          "name": "Amazon India",
+          "price": 209
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 179
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:03.294Z"
+    },
+    {
+      "id": "6ce78c7e-e247-418f-bb03-a411e25108c8",
+      "product_id": "99e28d50-619d-441d-8930-7fccba0050c4",
+      "comp_min": 399,
+      "comp_avg": 435,
+      "comp_max": 489,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 419
+        },
+        {
+          "name": "Amazon India",
+          "price": 449
+        },
+        {
+          "name": "Croma",
+          "price": 399
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 489
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 469
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:03.294Z"
+    },
+    {
+      "id": "d376adfd-ad3c-4c27-9731-ca13dda12f4e",
+      "product_id": "a17cc788-79b6-47cd-b991-45bbc6f5bb02",
+      "comp_min": 165,
+      "comp_avg": 183,
+      "comp_max": 205,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 179
+        },
+        {
+          "name": "Amazon India",
+          "price": 165
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 205
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:03.294Z"
+    },
+    {
+      "id": "a3f7f39a-67e5-4858-9e3a-b2941dd98dd1",
+      "product_id": "d312d89e-2f23-4c2e-bfaf-8cc16ef786a7",
+      "comp_min": 519,
+      "comp_avg": 539,
+      "comp_max": 559,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 529
+        },
+        {
+          "name": "Amazon India",
+          "price": 549
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 519
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 559
+        },
+        {
+          "name": "Croma",
+          "price": 539
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:03.294Z"
+    },
+    {
+      "id": "619c5477-1922-4132-8200-1c62c56ca991",
+      "product_id": "98f8a2fa-e4cf-47f9-ad3a-6ea30944a497",
+      "comp_min": 679,
+      "comp_avg": 719,
+      "comp_max": 749,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 699
+        },
+        {
+          "name": "Amazon India",
+          "price": 729
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 679
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 749
+        },
+        {
+          "name": "Croma",
+          "price": 719
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:03.294Z"
+    },
+    {
+      "id": "3a3681ea-e932-4bcf-93a7-3a17c90cde2c",
+      "product_id": "b9499eca-d30e-4672-bd87-3cb70a50debd",
+      "comp_min": 159,
+      "comp_avg": 164,
+      "comp_max": 169,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 159
+        },
+        {
+          "name": "Amazon India",
+          "price": 164
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 169
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:03.770Z"
+    },
+    {
+      "id": "b89370c6-6248-4752-8d2d-e8d917df33e7",
+      "product_id": "4d3e7a84-8201-4eef-ab22-e6ac1ff9bd58",
+      "comp_min": 449,
+      "comp_avg": 485.67,
+      "comp_max": 529,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 449
+        },
+        {
+          "name": "Amazon India",
+          "price": 479
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 529
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:03.770Z"
+    },
+    {
+      "id": "76d583e3-7465-4127-824c-50c4ea18ab3a",
+      "product_id": "bf6b54ac-eae3-4605-987a-0f9a2d429ce4",
+      "comp_min": 279,
+      "comp_avg": 325.2,
+      "comp_max": 369,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 299
+        },
+        {
+          "name": "Amazon India",
+          "price": 329
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 349
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 279
+        },
+        {
+          "name": "Croma",
+          "price": 369
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:03.770Z"
+    },
+    {
+      "id": "69b7a5c9-6da7-4a49-b061-3f94f83aca12",
+      "product_id": "abfeb69f-1e6a-4208-b5b1-94ff36fe51a1",
+      "comp_min": 399,
+      "comp_avg": 471,
+      "comp_max": 529,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 449
+        },
+        {
+          "name": "Amazon India",
+          "price": 399
+        },
+        {
+          "name": "Croma",
+          "price": 499
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 479
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 529
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:03.770Z"
+    },
+    {
+      "id": "a11b9ce1-6e3d-4e82-9694-c2835fbde6ee",
+      "product_id": "15d1f547-f3dd-4770-a352-353fe82a9c69",
+      "comp_min": 699,
+      "comp_avg": 799,
+      "comp_max": 899,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 749
+        },
+        {
+          "name": "Amazon India",
+          "price": 699
+        },
+        {
+          "name": "Croma",
+          "price": 899
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 799
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 849
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:03.770Z"
+    },
+    {
+      "id": "ee757a48-874f-4bbf-8735-f00727be071f",
+      "product_id": "fa95eece-7b2b-4975-86d9-3ffc461cd6a2",
+      "comp_min": 279,
+      "comp_avg": 302.33,
+      "comp_max": 329,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 279
+        },
+        {
+          "name": "Amazon India",
+          "price": 299
+        },
+        {
+          "name": "Croma",
+          "price": 329
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:04.264Z"
+    },
+    {
+      "id": "0b2ae581-b1c0-4108-9f78-a7ef86debafe",
+      "product_id": "8c216984-9990-40da-bf14-722810847596",
+      "comp_min": 249,
+      "comp_avg": 262.33,
+      "comp_max": 279,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 259
+        },
+        {
+          "name": "Amazon India",
+          "price": 249
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 279
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:04.264Z"
+    },
+    {
+      "id": "8f006675-be10-4299-97a8-bb3eaad2c227",
+      "product_id": "73e60b1a-9f11-45ce-a9b9-b5cc22843892",
+      "comp_min": 599,
+      "comp_avg": 674,
+      "comp_max": 749,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 649
+        },
+        {
+          "name": "Amazon India",
+          "price": 599
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 749
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 699
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:04.264Z"
+    },
+    {
+      "id": "3a619a54-18fb-423d-8b7a-abfa6083e003",
+      "product_id": "1255d8f4-730d-448a-8e52-1d7c6e51852b",
+      "comp_min": 549,
+      "comp_avg": 629,
+      "comp_max": 749,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 599
+        },
+        {
+          "name": "Amazon India",
+          "price": 649
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 549
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 699
+        },
+        {
+          "name": "Croma",
+          "price": 749
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:04.265Z"
+    },
+    {
+      "id": "2057eefc-a0d7-43f6-a777-23dd77830694",
+      "product_id": "432e57a0-72c6-47b1-9cbf-8fe724bdaec5",
+      "comp_min": 599,
+      "comp_avg": 651.2,
+      "comp_max": 699,
+      "sellers": [
+        {
+          "name": "Flipkart",
+          "price": 649
+        },
+        {
+          "name": "Amazon India",
+          "price": 599
+        },
+        {
+          "name": "Croma",
+          "price": 699
+        },
+        {
+          "name": "Reliance Digital",
+          "price": 629
+        },
+        {
+          "name": "Vijay Sales",
+          "price": 679
+        }
+      ],
+      "source": "ai_estimate",
+      "scraped_at": "2026-04-23T23:54:04.265Z"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "7ecea2d2-5c57-4158-b078-2d97b2b0bfd2",
+      "product_id": "b9499eca-d30e-4672-bd87-3cb70a50debd",
+      "suggested_price": 159,
+      "reasoning": "Priced slightly below average competitor price to gain market share while maintaining a profit margin above cost price",
+      "confidence": "high",
+      "urgency": "soon",
+      "status": "pending",
+      "created_at": "2026-04-23T23:48:54.615Z"
+    },
+    {
+      "id": "3bf3d971-8cae-43c6-823d-3b6743ddf751",
+      "product_id": "73e60b1a-9f11-45ce-a9b9-b5cc22843892",
+      "suggested_price": 749,
+      "reasoning": "Priced slightly below the competitor average to remain competitive while maximizing profit margins",
+      "confidence": "high",
+      "urgency": "soon",
+      "status": "pending",
+      "created_at": "2026-04-23T23:49:15.875Z"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "37720d4c-91d3-4eba-ad44-f3758f471991",
+      "product_id": "b9499eca-d30e-4672-bd87-3cb70a50debd",
+      "alert_type": "competitor_drop",
+      "message": "Flipkart dropped Maggi 12 Pack to ₹144 — 14.3% below your price of ₹168",
+      "metadata": {
+        "comp_min": 144,
+        "comp_avg": 155,
+        "your_price": 168,
+        "drop_pct": 14.3
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:17:42.735Z"
+    },
+    {
+      "id": "0e8d33b0-9165-4b2f-b090-719a3da1e075",
+      "product_id": "a17cc788-79b6-47cd-b991-45bbc6f5bb02",
+      "alert_type": "competitor_drop",
+      "message": "Amazon dropped Tata Toor Dal 1kg to ₹155 — 13.4% below your ₹179",
+      "metadata": {
+        "comp_min": 155,
+        "comp_avg": 165,
+        "your_price": 179,
+        "drop_pct": 13.4
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:12:42.735Z"
+    },
+    {
+      "id": "c2686ad8-b9e9-4c2e-a648-322bc43df92c",
+      "product_id": "0b8a0071-16cb-4cf3-bbde-40ee7800f214",
+      "alert_type": "competitor_drop",
+      "message": "Meesho has Surf Excel 2L at ₹469 — 14.6% below your ₹549",
+      "metadata": {
+        "comp_min": 469,
+        "comp_avg": 510,
+        "your_price": 549,
+        "drop_pct": 14.6
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:04:42.735Z"
+    },
+    {
+      "id": "08a98916-cec1-44e9-ab69-b73bc95934ce",
+      "product_id": "73e60b1a-9f11-45ce-a9b9-b5cc22843892",
+      "alert_type": "restock",
+      "message": "Amazon Basics Cotton Bedsheet has only 5 units left — running low!",
+      "metadata": {
+        "stock": 5,
+        "units_sold": 18
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:14:42.735Z"
+    },
+    {
+      "id": "15a65774-8b15-4c93-9fb0-37222131dcfa",
+      "product_id": "98f8a2fa-e4cf-47f9-ad3a-6ea30944a497",
+      "alert_type": "restock",
+      "message": "Fortune Sunlite Oil 5L has only 6 units left — restock soon",
+      "metadata": {
+        "stock": 6,
+        "units_sold": 55
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:10:42.735Z"
+    },
+    {
+      "id": "1afe1623-6368-4300-abb4-a6a4031b60e6",
+      "product_id": "327e8059-968b-48ab-acd3-4efeb2086ae1",
+      "alert_type": "competitor_drop",
+      "message": "JioMart dropped Dove 4-Pack to ₹245 — 17.2% below your ₹296",
+      "metadata": {
+        "comp_min": 245,
+        "comp_avg": 270,
+        "your_price": 296,
+        "drop_pct": 17.2
+      },
+      "seen": false,
+      "created_at": "2026-04-23T22:57:42.735Z"
+    },
+    {
+      "id": "b0b9bb69-ee36-42e1-8b02-6d5599e661e3",
+      "product_id": "abfeb69f-1e6a-4208-b5b1-94ff36fe51a1",
+      "alert_type": "competitor_drop",
+      "message": "Flipkart has boAt BassHeads 100 at ₹349 — 22.3% below your ₹449",
+      "metadata": {
+        "comp_min": 349,
+        "comp_avg": 399,
+        "your_price": 449,
+        "drop_pct": 22.3
+      },
+      "seen": false,
+      "created_at": "2026-04-23T22:52:42.735Z"
+    },
+    {
+      "id": "3209457d-a65a-418e-a71c-c7a58235da28",
+      "product_id": "b347df46-31e2-4d73-9453-a88a980c4b1e",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Milton Aqua SS Water Bottle 1L dropped to ₹549 (8.3% below your ₹599)",
+      "metadata": {
+        "comp_min": 549,
+        "comp_avg": 629,
+        "your_price": 599,
+        "drop_pct": 8.3
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:44:37.889Z"
+    },
+    {
+      "id": "f9eda1d5-ba03-4a63-ab88-0e4e294d2baf",
+      "product_id": "cdf4d4b6-80e2-4bc4-b106-06306572cd43",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Scotch-Brite Scrub Pad Pack of 6 dropped to ₹109 (8.4% below your ₹119)",
+      "metadata": {
+        "comp_min": 109,
+        "comp_avg": 127.2,
+        "your_price": 119,
+        "drop_pct": 8.4
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:44:37.889Z"
+    },
+    {
+      "id": "35e107d8-2379-4601-a32a-7bc7b4b5f738",
+      "product_id": "e99b607b-49fc-4160-9325-d4ff40fd3745",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Colgate MaxFresh Toothpaste 300g dropped to ₹179 (10.1% below your ₹199)",
+      "metadata": {
+        "comp_min": 179,
+        "comp_avg": 199,
+        "your_price": 199,
+        "drop_pct": 10.1
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:44:38.553Z"
+    },
+    {
+      "id": "6a67e0cf-46d4-4bbe-a2c1-a133e596b332",
+      "product_id": "99e28d50-619d-441d-8930-7fccba0050c4",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Nivea Body Lotion Cocoa Nourish 400ml dropped to ₹399 (11.1% below your ₹449)",
+      "metadata": {
+        "comp_min": 399,
+        "comp_avg": 447,
+        "your_price": 449,
+        "drop_pct": 11.1
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:44:38.553Z"
+    },
+    {
+      "id": "79c7fba0-921a-4cf2-8257-75fba4e4c20a",
+      "product_id": "a17cc788-79b6-47cd-b991-45bbc6f5bb02",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Tata Sampann Toor Dal 1kg dropped to ₹165 (7.8% below your ₹179)",
+      "metadata": {
+        "comp_min": 165,
+        "comp_avg": 181,
+        "your_price": 179,
+        "drop_pct": 7.8
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:44:38.553Z"
+    },
+    {
+      "id": "00cdb2d4-aa35-4276-b56b-9e23a3ada7c9",
+      "product_id": "b9499eca-d30e-4672-bd87-3cb70a50debd",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Maggi 2-Min Masala Noodles 12 Pack dropped to ₹149 (11.3% below your ₹168)",
+      "metadata": {
+        "comp_min": 149,
+        "comp_avg": 157.33,
+        "your_price": 168,
+        "drop_pct": 11.3
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:44:39.124Z"
+    },
+    {
+      "id": "f4dcaf89-8b19-422f-a57a-cc64044a6b65",
+      "product_id": "4d3e7a84-8201-4eef-ab22-e6ac1ff9bd58",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Jockey Men Cotton T-Shirt dropped to ₹449 (10.0% below your ₹499)",
+      "metadata": {
+        "comp_min": 449,
+        "comp_avg": 485.67,
+        "your_price": 499,
+        "drop_pct": 10
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:44:39.124Z"
+    },
+    {
+      "id": "b387a6f7-0828-4ae2-9551-7b3bfe4690a2",
+      "product_id": "abfeb69f-1e6a-4208-b5b1-94ff36fe51a1",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for boAt BassHeads 100 Earphones dropped to ₹399 (11.1% below your ₹449)",
+      "metadata": {
+        "comp_min": 399,
+        "comp_avg": 451,
+        "your_price": 449,
+        "drop_pct": 11.1
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:44:39.124Z"
+    },
+    {
+      "id": "d3b936ab-b2c8-4a26-ad44-cee997508f80",
+      "product_id": "15d1f547-f3dd-4770-a352-353fe82a9c69",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Ambrane 10000mAh Power Bank dropped to ₹699 (12.5% below your ₹799)",
+      "metadata": {
+        "comp_min": 699,
+        "comp_avg": 799,
+        "your_price": 799,
+        "drop_pct": 12.5
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:44:39.124Z"
+    },
+    {
+      "id": "a5230990-7487-492f-86ff-0143e6eeccc9",
+      "product_id": "fa95eece-7b2b-4975-86d9-3ffc461cd6a2",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Wipro 9W LED Bulb Pack of 4 dropped to ₹279 (6.7% below your ₹299)",
+      "metadata": {
+        "comp_min": 279,
+        "comp_avg": 301,
+        "your_price": 299,
+        "drop_pct": 6.7
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:44:39.702Z"
+    },
+    {
+      "id": "16dafbde-ae14-42eb-b831-3f8df85cace6",
+      "product_id": "8c216984-9990-40da-bf14-722810847596",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Classmate Long Notebook Pack of 6 dropped to ₹249 (7.8% below your ₹270)",
+      "metadata": {
+        "comp_min": 249,
+        "comp_avg": 262.33,
+        "your_price": 270,
+        "drop_pct": 7.8
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:44:39.702Z"
+    },
+    {
+      "id": "c4091721-6b6e-4dc1-a711-1561eaa25923",
+      "product_id": "73e60b1a-9f11-45ce-a9b9-b5cc22843892",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Amazon Basics Cotton Bedsheet King dropped to ₹649 (7.2% below your ₹699)",
+      "metadata": {
+        "comp_min": 649,
+        "comp_avg": 724,
+        "your_price": 699,
+        "drop_pct": 7.2
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:44:39.703Z"
+    },
+    {
+      "id": "be8c74b7-0a1b-402d-9409-61bcc2701b5f",
+      "product_id": "1255d8f4-730d-448a-8e52-1d7c6e51852b",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Trident Cotton Bath Towel Set of 2 dropped to ₹549 (8.3% below your ₹599)",
+      "metadata": {
+        "comp_min": 549,
+        "comp_avg": 629,
+        "your_price": 599,
+        "drop_pct": 8.3
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:44:39.703Z"
+    },
+    {
+      "id": "0db8cd12-dcc4-478c-a384-4ae1167520ad",
+      "product_id": "ca105e7e-4eb9-4032-bac0-62089f6a0f41",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Lizol Floor Cleaner Citrus 2L dropped to ₹350 (12.3% below your ₹399)",
+      "metadata": {
+        "comp_min": 350,
+        "comp_avg": 416,
+        "your_price": 399,
+        "drop_pct": 12.3
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:54:02.883Z"
+    },
+    {
+      "id": "c8c00ac9-16ff-4c40-bfd5-fb3eada07976",
+      "product_id": "b347df46-31e2-4d73-9453-a88a980c4b1e",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Milton Aqua SS Water Bottle 1L dropped to ₹549 (8.3% below your ₹599)",
+      "metadata": {
+        "comp_min": 549,
+        "comp_avg": 629,
+        "your_price": 599,
+        "drop_pct": 8.3
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:54:02.883Z"
+    },
+    {
+      "id": "751f5110-196b-4b71-8c79-ed5dbb9b278b",
+      "product_id": "cdf4d4b6-80e2-4bc4-b106-06306572cd43",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Scotch-Brite Scrub Pad Pack of 6 dropped to ₹109 (8.4% below your ₹119)",
+      "metadata": {
+        "comp_min": 109,
+        "comp_avg": 123,
+        "your_price": 119,
+        "drop_pct": 8.4
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:54:02.883Z"
+    },
+    {
+      "id": "c4ec04a4-7803-4639-ab10-5ea4708efd71",
+      "product_id": "e99b607b-49fc-4160-9325-d4ff40fd3745",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Colgate MaxFresh Toothpaste 300g dropped to ₹179 (10.1% below your ₹199)",
+      "metadata": {
+        "comp_min": 179,
+        "comp_avg": 196,
+        "your_price": 199,
+        "drop_pct": 10.1
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:54:03.294Z"
+    },
+    {
+      "id": "cd10bbf2-38d3-491d-b4dd-3203722a3918",
+      "product_id": "99e28d50-619d-441d-8930-7fccba0050c4",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Nivea Body Lotion Cocoa Nourish 400ml dropped to ₹399 (11.1% below your ₹449)",
+      "metadata": {
+        "comp_min": 399,
+        "comp_avg": 435,
+        "your_price": 449,
+        "drop_pct": 11.1
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:54:03.294Z"
+    },
+    {
+      "id": "b502b168-d77d-4347-ab56-6499416ba9cd",
+      "product_id": "a17cc788-79b6-47cd-b991-45bbc6f5bb02",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Tata Sampann Toor Dal 1kg dropped to ₹165 (7.8% below your ₹179)",
+      "metadata": {
+        "comp_min": 165,
+        "comp_avg": 183,
+        "your_price": 179,
+        "drop_pct": 7.8
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:54:03.294Z"
+    },
+    {
+      "id": "3c5013a0-81ef-409d-be3d-ffc8ae6e6e42",
+      "product_id": "b9499eca-d30e-4672-bd87-3cb70a50debd",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Maggi 2-Min Masala Noodles 12 Pack dropped to ₹159 (5.4% below your ₹168)",
+      "metadata": {
+        "comp_min": 159,
+        "comp_avg": 164,
+        "your_price": 168,
+        "drop_pct": 5.4
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:54:03.770Z"
+    },
+    {
+      "id": "71c8f29e-6459-43d4-88b6-593894b53897",
+      "product_id": "4d3e7a84-8201-4eef-ab22-e6ac1ff9bd58",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Jockey Men Cotton T-Shirt dropped to ₹449 (10.0% below your ₹499)",
+      "metadata": {
+        "comp_min": 449,
+        "comp_avg": 485.67,
+        "your_price": 499,
+        "drop_pct": 10
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:54:03.770Z"
+    },
+    {
+      "id": "8b43274b-e126-43b7-b472-6ebb8bf7e6c9",
+      "product_id": "bf6b54ac-eae3-4605-987a-0f9a2d429ce4",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Bata Men Slippers dropped to ₹279 (6.7% below your ₹299)",
+      "metadata": {
+        "comp_min": 279,
+        "comp_avg": 325.2,
+        "your_price": 299,
+        "drop_pct": 6.7
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:54:03.770Z"
+    },
+    {
+      "id": "4bfcb393-2b84-44f9-af00-6da218df8810",
+      "product_id": "abfeb69f-1e6a-4208-b5b1-94ff36fe51a1",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for boAt BassHeads 100 Earphones dropped to ₹399 (11.1% below your ₹449)",
+      "metadata": {
+        "comp_min": 399,
+        "comp_avg": 471,
+        "your_price": 449,
+        "drop_pct": 11.1
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:54:03.770Z"
+    },
+    {
+      "id": "7360cec2-352a-4bb9-bd2b-5ed347b8faea",
+      "product_id": "15d1f547-f3dd-4770-a352-353fe82a9c69",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Ambrane 10000mAh Power Bank dropped to ₹699 (12.5% below your ₹799)",
+      "metadata": {
+        "comp_min": 699,
+        "comp_avg": 799,
+        "your_price": 799,
+        "drop_pct": 12.5
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:54:03.770Z"
+    },
+    {
+      "id": "f2601ba7-c8f4-4f24-bd84-9165eb74b098",
+      "product_id": "fa95eece-7b2b-4975-86d9-3ffc461cd6a2",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Wipro 9W LED Bulb Pack of 4 dropped to ₹279 (6.7% below your ₹299)",
+      "metadata": {
+        "comp_min": 279,
+        "comp_avg": 302.33,
+        "your_price": 299,
+        "drop_pct": 6.7
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:54:04.264Z"
+    },
+    {
+      "id": "c112f4e4-7b7e-4c50-b715-ffebed9093d2",
+      "product_id": "8c216984-9990-40da-bf14-722810847596",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Classmate Long Notebook Pack of 6 dropped to ₹249 (7.8% below your ₹270)",
+      "metadata": {
+        "comp_min": 249,
+        "comp_avg": 262.33,
+        "your_price": 270,
+        "drop_pct": 7.8
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:54:04.264Z"
+    },
+    {
+      "id": "eeb42567-1c24-4b3a-bcf7-ae6d0fc1b142",
+      "product_id": "73e60b1a-9f11-45ce-a9b9-b5cc22843892",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Amazon Basics Cotton Bedsheet King dropped to ₹599 (14.3% below your ₹699)",
+      "metadata": {
+        "comp_min": 599,
+        "comp_avg": 674,
+        "your_price": 699,
+        "drop_pct": 14.3
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:54:04.265Z"
+    },
+    {
+      "id": "c1783035-71f5-42f8-8262-33a3c8a58c07",
+      "product_id": "1255d8f4-730d-448a-8e52-1d7c6e51852b",
+      "alert_type": "competitor_drop",
+      "message": "Competitor price for Trident Cotton Bath Towel Set of 2 dropped to ₹549 (8.3% below your ₹599)",
+      "metadata": {
+        "comp_min": 549,
+        "comp_avg": 629,
+        "your_price": 599,
+        "drop_pct": 8.3
+      },
+      "seen": false,
+      "created_at": "2026-04-23T23:54:04.265Z"
+    }
+  ]
+}

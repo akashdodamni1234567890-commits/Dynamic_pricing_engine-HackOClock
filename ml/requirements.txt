@@ -1,0 +1,7 @@
+supabase
+xgboost
+scikit-learn
+pandas
+numpy
+joblib
+python-dotenv
